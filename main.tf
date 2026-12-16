@@ -11,7 +11,7 @@ terraform {
 resource "aws_cloudformation_stack" "oe_patterns_jitsi" {
   name = var.stack_name
 
-  template_url = "https://awsmp-cft-360312772214-1782838185296.s3.us-east-1.amazonaws.com/306e7277-01e0-469e-ab89-677d135bf4e7/306e7277-01e0-469e-ab89-677d135bf4e7/template.yaml"
+  template_url = "https://awsmp-cft-360312772214-1782838185296.s3.us-east-1.amazonaws.com/a770f493-c16b-4cd2-abcb-9fd3d707d531/template.yaml"
 
   capabilities = ["CAPABILITY_NAMED_IAM"]
 
