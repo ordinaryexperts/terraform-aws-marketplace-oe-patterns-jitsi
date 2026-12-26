@@ -1,5 +1,12 @@
 # Unreleased
 
+4.5.0
+-----
+* Updated to use Jitsi pattern 4.5.0 CloudFormation template (Jitsi stable-11653; Debian 13 base image, so the default SSH user is now `admin` instead of `ubuntu`)
+* Fixes the video bridge advertising only one load balancer address after an instance replacement, and Jibri logging its passwords when recording is enabled
+* No new or changed template parameters or outputs; no module variable changes
+* See the pattern CHANGELOG for details: https://github.com/ordinaryexperts/aws-marketplace-oe-patterns-jitsi/blob/main/CHANGELOG.md
+
 4.4.0
 -----
 * Updated to use Jitsi pattern 4.4.0 CloudFormation template
