@@ -1,5 +1,11 @@
 # Unreleased
 
+4.5.1
+-----
+* Updated to use Jitsi pattern 4.5.1 CloudFormation template. Fixes recording (`ENABLE_RECORDING=1`), which failed on 4.5.0 ("Failed to join the call"), and `stop.sh` now stops Jibri, Jigasi, the transcriber and Etherpad. Updating the stack replaces the instance. If you enabled recording on 4.5.0 or earlier, see the Jibri password rotation steps in the pattern README
+* No new or changed template parameters or outputs; no module variable changes
+* See the pattern CHANGELOG for details: https://github.com/ordinaryexperts/aws-marketplace-oe-patterns-jitsi/blob/main/CHANGELOG.md
+
 4.5.0
 -----
 * Updated to use Jitsi pattern 4.5.0 CloudFormation template (Jitsi stable-11653; Debian 13 base image, so the default SSH user is now `admin` instead of `ubuntu`)
